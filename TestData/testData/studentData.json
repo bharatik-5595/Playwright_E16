@@ -1,0 +1,18 @@
+{
+  "testName": "Valid registration - female student",
+  "url": "https://demoqa.com/automation-practice-form",
+  "name": "Bharati",
+  "lastname": "Katyal",
+  "email": "bharati.katyal@gmail.com",
+  "gender": "Female",
+  "mob": "9999313709",
+  "year": "1978",
+  "month": "4",
+  "day": "27",
+  "subject": "English",
+  "hobbies": ["Reading", "Music"],
+  "picturepath": "uploadfile/demo.txt",
+  "address": "JanakPuri",
+  "state": "NCR",
+  "city": "Delhi"
+}
